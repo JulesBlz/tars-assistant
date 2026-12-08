@@ -26,3 +26,7 @@ agent/logs/
 agent/cache/
 agent/__pycache__/
 docs/*.pdf
+
+# Modelfiles réels : contiennent le portrait personnel, ne jamais versionner
+finetune/Modelfile.*
+!finetune/Modelfile.example

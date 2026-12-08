@@ -113,7 +113,7 @@ Coming soon.
 - `audio.py` — STT (Whisper) and TTS (Piper)
 - `gmail_client.py` / `calendar_client.py` — Read-only Google integrations
 - `dataset/` — Fine-tuning dataset generation scripts and data (v1, v2)
-- `finetune/` — Modelfiles and merge script (LoRA adapter and GGUF weights gitignored)
+- `finetune/` — `Modelfile.example` (template, the real Modelfiles with the personal portrait stay local) and merge script (LoRA adapter and GGUF weights gitignored)
 - `index.html` — Web interface
 - `knowledge/` — Personal documents (gitignored)
 - `voices/` — Piper voices (gitignored)
